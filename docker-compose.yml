@@ -1,0 +1,22 @@
+name: nextcloud-developer-documentation-mcp
+
+services:
+  nextcloud-developer-documentation-mcp:
+    container_name: nextcloud-developer-documentation-mcp
+    build:
+      context: .
+      target: base
+    image: nextcloud-developer-documentation-mcp:latest
+    environment:
+      DOC_SOURCE_URLS: |
+        https://github.com/nextcloud-deps/ocp
+        https://github.com/nextcloud/documentation/tree/master/developer_manual
+        https://github.com/nextcloud/server/blob/master/openapi.json
+    volumes:
+      - nextcloud-docs-data:/data
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+volumes:
+  nextcloud-docs-data:
