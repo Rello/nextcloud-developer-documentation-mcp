@@ -12,6 +12,7 @@ services:
         https://github.com/nextcloud-deps/ocp
         https://github.com/nextcloud/documentation/tree/master/developer_manual
         https://github.com/nextcloud/server/blob/master/openapi.json
+        https://github.com/nextcloud-libraries/nextcloud-vue
     volumes:
       - nextcloud-docs-data:/data
     ports:

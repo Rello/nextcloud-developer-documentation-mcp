@@ -7,6 +7,7 @@ The first configured sources are:
 - `https://github.com/nextcloud-deps/ocp` (full repo, recursive)
 - `https://github.com/nextcloud/documentation/tree/master/developer_manual` (subtree, recursive)
 - `https://github.com/nextcloud/server/blob/master/openapi.json`
+- `https://github.com/nextcloud-libraries/nextcloud-vue` (upstream source for `node_modules/@nextcloud/vue`)
 
 The `nextcloud-developer-documentation-mcp` container runs as a persistent HTTP MCP service on `http://localhost:8000/nextcloud-developer-documentation-mcp`.
 On every container start, all configured source URLs are refreshed and the index is rebuilt
@@ -36,7 +37,7 @@ The intended end-user configuration is minimal:
 
 By default, these file extensions are indexed from all configured source URLs:
 
-- `.md`, `.php`, `.rst`, `.txt`, `.yml`, `.yaml`, `.json`
+- `.md`, `.php`, `.rst`, `.txt`, `.yml`, `.yaml`, `.json`, `.js`, `.ts`, `.vue`, `.css`, `.scss`
 
 The index is a SQLite FTS5 database persisted in a Docker volume (`nextcloud-docs-data`).
 
