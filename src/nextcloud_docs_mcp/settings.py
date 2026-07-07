@@ -7,7 +7,20 @@ import os
 import re
 from urllib.parse import urlparse
 
-DEFAULT_INCLUDE_EXTENSIONS = (".md", ".php", ".rst", ".txt", ".yml", ".yaml", ".json")
+DEFAULT_INCLUDE_EXTENSIONS = (
+    ".md",
+    ".php",
+    ".rst",
+    ".txt",
+    ".yml",
+    ".yaml",
+    ".json",
+    ".js",
+    ".ts",
+    ".vue",
+    ".css",
+    ".scss",
+)
 DEFAULT_MAX_FILE_BYTES = 3_000_000
 DEFAULT_CHUNK_CHARS = 1_800
 DEFAULT_CHUNK_OVERLAP_CHARS = 220
